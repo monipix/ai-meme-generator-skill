@@ -1,0 +1,18 @@
+{
+  "name": "monipix-meme-generator",
+  "displayName": "Monipix Meme Generator",
+  "version": "1.0.0",
+  "description": "Create crisp custom memes with classic outlined captions or modern caption bars using Monipix Meme Generator.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/meme-generator",
+  "repository": "https://github.com/monipix/ai-meme-generator-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Create a watermark-free caption-bar meme on my uploaded photo saying 'POV: Everything passed CI on the first run'",
+    "Make a classic meme on the midnight template: top 'DEPLOYED ON FRIDAY' bottom 'ALL TESTS PASSED'",
+    "Show me the 4 built-in meme starter templates I can use"
+  ]
+}

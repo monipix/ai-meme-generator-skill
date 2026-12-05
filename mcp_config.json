@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://meme-generator.plugins.monipix.com/mcp"
+    }
+  }
+}
